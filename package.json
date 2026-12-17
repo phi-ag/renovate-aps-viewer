@@ -18,7 +18,7 @@
     "check": "pnpm format:check && pnpm typecheck"
   },
   "devDependencies": {
-    "prettier": "3.10.2",
+    "prettier": "3.10.3",
     "typescript": "7.0.2",
     "wrangler": "4.173.1"
   },
