@@ -23,7 +23,7 @@
     "wrangler": "4.176.0"
   },
   "engines": {
-    "node": "26.15.1"
+    "node": "27.0.0-alpha.0.5.0"
   },
   "packageManager": "pnpm@12.30.1"
 }
