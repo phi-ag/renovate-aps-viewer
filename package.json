@@ -20,7 +20,7 @@
   "devDependencies": {
     "prettier": "3.10.3",
     "typescript": "7.1.2",
-    "wrangler": "4.176.0"
+    "wrangler": "4.176.1"
   },
   "engines": {
     "node": "26.15.1"
